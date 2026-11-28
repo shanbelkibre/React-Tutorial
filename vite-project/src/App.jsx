@@ -3,10 +3,12 @@ import "./App.css";
 import NavBar from "../src/component/navBar";
 import InterShipCard from "../src/component/intershipCard";
 import InternshipApplication from "../src/component/formAndInputControled";
+import CustomCounter from "../src/component/usecustomfile";
 
 function App() {
   return (
     <>
+      <CustomCounter />
       <NavBar />
       <article>
         <InterShipCard
@@ -21,6 +23,8 @@ function App() {
       <article>
         <InternshipApplication />
       </article>
+
+      <CustomCounter/>
     </>
   );
 }
